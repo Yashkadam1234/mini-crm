@@ -3,6 +3,11 @@
 A full-stack Lead Management System built with React, Node.js, Express, and PostgreSQL. This app allows sales teams to efficiently manage and track leads through their sales pipeline.
 
 ## 📸 Screenshots
+"The UI kept simple and smoothly working "
+
+<img width="1432" height="838" alt="image" src="https://github.com/user-attachments/assets/fbfd5579-0e2f-4adf-ae7d-664bd9245bec" />
+"The UI is kept simple and smoothly working "
+
 
 > _Add screenshots of your app here_
 
